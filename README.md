@@ -51,7 +51,3 @@ RESUMO:
     # - Funções de serviço para interagir com o usuário e executar operações bancárias.
     # - Uma função principal que orquestra o fluxo do programa, apresentando um menu interativo ao usuário.
 
-Os próximos passos seriam:
-
-Criar uma interface grafica, importando algumas bibliotecas, provavelmente: import tkinter e import customtkinter.
-Executar como .exe e atribuir um atalho para acesso rápido...
