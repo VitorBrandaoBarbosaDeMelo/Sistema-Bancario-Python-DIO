@@ -4,6 +4,8 @@ from datetime import datetime
 import json
 import os
 
+from tempCodeRunnerFile import CONTAS, USUARIOS, criar_usuario
+
 # --- Constantes e Configurações ---
 ARQUIVO_USUARIOS = "usuarios.json"
 ARQUIVO_CONTAS = "contas.json"
@@ -325,19 +327,19 @@ def main():
             print(f"\nSaldo Atual: R$ {conta['saldo']:.2f}")
             print("==========================================")
             
-    elif opcao == "n":
-        criar_usuario(USUARIOS)
+        elif opcao == "n":
+            criar_usuario(USUARIOS)
 
-    elif opcao == "nc": 
-        numero_conta = len(CONTAS) + 1
-        criar_conta(AGENCIA, numero_conta, USUARIOS, CONTAS)
+        elif opcao == "nc": 
+            numero_conta = len(CONTAS) + 1
+            criar_conta(AGENCIA, numero_conta, USUARIOS, CONTAS)
 
-    elif opcao == "lc": 
-        listar_contas(CONTAS)
+        elif opcao == "lc": 
+            listar_contas(CONTAS)
 
-    elif opcao == "q":
-        break
+        elif opcao == "q":
+            break
 
-    else:
-        print("Operação inválida, por favor selecione novamente a operação desejada.")
-        
+        else:
+            print("Operação inválida, por favor selecione novamente a operação desejada.")
+            
